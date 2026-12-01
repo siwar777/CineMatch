@@ -35,3 +35,25 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+/* =================================
+   CINEMATCH - GLOBAL THEME
+================================= */
+
+:root {
+  --ion-background-color: #101820;
+  --ion-text-color: #F5F1E8;
+
+  --ion-color-primary: #FF7849;
+  --ion-color-primary-rgb: 255, 120, 73;
+  --ion-color-primary-contrast: #101820;
+  --ion-color-primary-contrast-rgb: 16, 24, 32;
+  --ion-color-primary-shade: #e06a40;
+  --ion-color-primary-tint: #ff865b;
+
+  --ion-color-secondary: #21B6A8;
+  --ion-color-secondary-rgb: 33, 182, 168;
+  --ion-color-secondary-contrast: #101820;
+  --ion-color-secondary-contrast-rgb: 16, 24, 32;
+  --ion-color-secondary-shade: #1d9f94;
+  --ion-color-secondary-tint: #37bdb0;
+}
