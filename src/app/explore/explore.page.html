@@ -1,13 +1,106 @@
-<ion-header [translucent]="true">
+
+<ion-header>
   <ion-toolbar>
-    <ion-title>explore</ion-title>
+    <ion-title>Explore</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">explore</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content [fullscreen]="true" [scrollY]="true">
+
+  <div class="explore-container">
+
+    <p class="section-label">FIND YOUR NEXT FAVORITE</p>
+
+    <h1>
+      Explore
+      <span>Movies.</span>
+    </h1>
+
+    <p class="explore-description">
+      Discover movies, explore different genres
+      and find your next cinematic experience.
+    </p>
+
+    <ion-searchbar
+      placeholder="Search movies..."
+      animated="true">
+    </ion-searchbar>
+
+    <div class="genre-section">
+      <h2>Browse by Genre</h2>
+
+      <div class="genre-list">
+        <ion-chip color="primary">Action</ion-chip>
+        <ion-chip color="secondary">Comedy</ion-chip>
+        <ion-chip color="primary">Drama</ion-chip>
+        <ion-chip color="secondary">Horror</ion-chip>
+        <ion-chip color="primary">Romance</ion-chip>
+        <ion-chip color="secondary">Sci-Fi</ion-chip>
+      </div>
+    </div>
+
+    <div class="movies-section">
+
+      <div class="section-heading">
+        <h2>Popular Movies</h2>
+        <p>Discover what's trending</p>
+      </div>
+
+      <div class="movies-list">
+
+        <div class="movie-card">
+          <div class="movie-poster">
+  <span class="poster-label">FEATURED</span>
+ <button
+  class="favorite-btn"
+  type="button"
+  (click)="toggleFavorite('Inception')">
+  {{ isFavorite('Inception') ? '♥' : '♡' }}
+</button>
+  <span class="poster-icon">🎬</span>
+</div>
+          <div class="movie-info">
+            <h3>Inception</h3>
+            <p>2010 · Sci-Fi / Action</p>
+            <span class="movie-rating">★ 8.8 / 10</span>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-poster">
+            <button
+  class="favorite-btn"
+  (click)="toggleFavorite('The Dark Knight')">
+  {{ isFavorite('The Dark Knight') ? '♥' : '♡' }}
+</button>
+            <span class="poster-icon">🦇</span>
+          </div>
+          <div class="movie-info">
+            <h3>The Dark Knight</h3>
+            <p>2008 · Action / Drama</p>
+            <span class="movie-rating">★ 9.0 / 10</span>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <div class="movie-poster">
+            <button
+  class="favorite-btn"
+  (click)="toggleFavorite('Interstellar')">
+  {{ isFavorite('Interstellar') ? '♥' : '♡' }}
+</button>
+            <span class="poster-icon">🚀</span>
+          </div>
+          <div class="movie-info">
+            <h3>Interstellar</h3>
+            <p>2014 · Sci-Fi / Adventure</p>
+            <span class="movie-rating">★ 8.7 / 10</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
 </ion-content>
